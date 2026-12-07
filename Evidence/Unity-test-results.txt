@@ -1,0 +1,12 @@
+TC-C01 PASS Sai tên đăng nhập hoặc mật khẩu
+TC-C03 PASS Xin chào asm2a1207082029 · Số dư: 0 Xu
+TC-C04 PASS Warrior, Mage, Archer
+TC-C05 PASS Tên nhân vật phải có từ 2 đến 50 ký tự.
+TC-C06 PASS Cấp: 1 | HP: 150 | Công: 12 | Thủ: 10
+TC-C07 PASS Cấp: 5 | HP: 230 | Công: 24 | Thủ: 22
+TC-C11 PASS Xin chào asm2b1207082029 · Số dư: 0 Xu | Chưa có nhân vật – hãy tạo ở khung bên trái.
+TC-C09 PASS Cấp: 100 | HP: 2130 | Công: 309 | Thủ: 307 | Nhân vật đã đạt cấp tối đa (100)
+TC-C08 PASS Web Lab 8 sau khi tải lại: Arthur | Warrior | Cấp 5 | HP 230 | Công 24 | Thủ 22 | Số dư 0 Xu
+TC-C10 PASS Không tìm thấy nhân vật của bạn
+TC-C02 PASS Không kết nối được máy chủ API. Hãy kiểm tra BE đã chạy chưa.
+DEMO PASS Xin chào asm2lts1207153032 · Số dư: 200 Xu
